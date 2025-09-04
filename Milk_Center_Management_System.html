@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milk Center Management System</title>
+    <link rel="stylesheet" href="Milk_Center_Management_System.css">
+    <script src="Milk_Center_Management_System.js" defer></script>
+</head>
+<body>
+    <div class="head">
+            <h1>🥛 Milk Center  Management System</h1>
+    </div>
+
+    <div class="main">
+        <div class="add_farmer">
+            <label>Add Farmer</label><br>
+            <input type="text" id="farmer_name" placeholder="Farmer Name"><br>
+            <input type="text" id="village" placeholder="Village"><br>
+            <button id="add_btn_farmer">Add Farmer</button>
+        </div>
+        <div class="milk_collection">
+            <label>Milk Collection</label><br>
+            <select id="select">
+                <option>Select Framer Name</option>
+            </select><br>
+            <input type="text" id="item" placeholder="Milk(Liters)"><br>
+            <input type="text" id="fat" placeholder="Fat%"><br>
+            <button id="add_btn_collection">Add Collection</button>
+        </div>
+        </div>
+        
+        <div class="record">
+            <div class="farmer_list">
+                <label>Farmer List</label><br>
+                <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Village</th>
+                </tr>
+                <tbody id="add_farmer_table"></tbody>
+                </table>
+
+            </div>
+            <div class="collection_record">
+                <label>Collection Records</label><br>
+            <table>
+            <tr>
+                <th>Farmer</th>
+                <th>Qty (L)</th>
+                <th>Fat %</th>
+                <th>Date</th>
+            </tr>
+            <tbody id="collection_rec"></tbody>
+            </table>
+
+        </div>
+    </div> 
+</body>
+</html>

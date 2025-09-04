@@ -1,0 +1,172 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    font-family: monospace;
+}
+body
+{
+    background-color: rgb(191, 190, 190);
+}
+.main,.record
+{
+    display: flex;
+    font-size: 18px;
+}
+.head
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgb(1, 148, 116);
+    padding: 20px;
+    text-align: center;
+    font-size: 16px;
+    z-index: 999;
+    color:rgb(251, 255, 0);
+    box-shadow: -1px -1px 5px 1px #3a3a3a;
+}
+input
+{
+    padding: 5px;
+    border-style: none;
+    outline: none;
+    width: 300px;
+    margin-top: 20px;
+    background-color: rgb(247, 238, 191);
+    padding: 10px;
+    border-radius: 5px;
+    border-bottom: #000 2px solid;
+}
+.add_farmer
+{
+    border-style: none;
+    border-radius: 10px;
+    background-color:#ffff;
+    padding: 40px;
+    height: 220px;
+    width: 400px;
+    align-items: center;
+    text-align: center;
+    margin-left: 300px;
+    margin-top: 150px;
+    box-shadow: -1px -1px 5px 1px #3a3a3a;
+}
+.add_farmer:hover
+{
+    box-shadow: 5px 5px 5px rgb(0, 255, 217),-5px -5px 5px rgba(0, 255, 115, 0.875);
+
+}
+.collection_record:hover
+{
+    box-shadow: 5px 5px 5px rgb(0, 255, 217),-5px -5px 5px rgba(0, 255, 115, 0.875);
+}
+.farmer_list:hover
+{
+    box-shadow: 5px 5px 5px rgb(0, 255, 217),-5px -5px 5px rgba(0, 255, 115, 0.875);
+}
+.milk_collection:hover
+{
+    box-shadow: 5px 5px 5px rgb(0, 255, 217),-5px -5px 5px rgba(0, 255, 115, 0.875);
+}
+select
+{
+    margin-top: 10px;
+    width: 320px;
+    padding: 8px;
+}
+button
+{
+    padding: 5px;
+    border-style: none;
+    outline: none;
+    width: 320px;
+    margin-top: 20px;
+    background-color:lightgreen;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+}
+button:hover
+{
+    background-color: rgb(13, 189, 86);
+    transition: 1s;
+}
+
+label
+{
+    color: rgb(0, 102, 255);
+    font-size: 25px;
+    font-weight: 300;
+}
+.milk_collection
+{
+    border-style: none;
+    border-radius: 10px;
+    background-color:#ffff;
+    padding: 40px;
+    height: 220px;
+    width: 400px;
+    align-items: center;
+    text-align: center;
+    margin-left: 50px;
+    margin-top: 150px;
+    box-shadow: -1px -1px 5px 1px #3a3a3a;
+}
+.farmer_list
+{
+    border-style: none;
+    border-radius: 10px;
+    background-color:#ffff;
+    padding: 40px;
+    height: auto;
+    width: 400px;
+    align-items: center;
+    text-align: center;
+    margin-left: 300px;
+    margin-top: 80px;
+    box-shadow: -1px -1px 5px 1px #3a3a3a;
+}
+table
+{
+    border-collapse: collapse;
+    width: 100%;    
+}
+th
+{
+    margin-top: 10px;
+    background-color: lightgreen;
+    padding: 10px;
+    border-color: #ccc;
+}
+tr{
+    background-color: #fff3e5;
+    color: #000;
+    text-align: center;
+    padding: 10px;
+}
+td{
+    border: 1px solid #ccc;
+    padding: 10px;
+    font-size: 17px;
+}
+.collection_record
+{
+    border-style: none;
+    border-radius: 10px;
+    background-color:#ffff;
+    padding: 40px;
+    height: auto;
+    width: 400px;
+    align-items: center;
+    text-align: center;
+    margin-left: 50px;
+    margin-top: 80px;
+    box-shadow: -1px -1px 5px 1px #3a3a3a;
+}
+::placeholder
+{
+    color: #000;
+}
